@@ -1,5 +1,7 @@
 # Keyboard Disabler
 
+###v1.0.2
+
 Lock the Android touch keyboard in Acode with a floating button or a double
 tap, without losing the ability to move the cursor by touching the screen.
 

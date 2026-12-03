@@ -1,15 +1,16 @@
 {
-  "id": "com.acode.plugin.key.dis.repechul",
+  "id": "com.repechul.acode.keyboard.disabler.plugin",
   "name": "Keyboard Disabler",
   "main": "main.js",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "readme": "readme.md",
+  "changelogs": "changelogs.md",
   "icon": "icon.png",
   "files": [],
   "minVersionCode": 290,
   "price": 0,
   "license": "MIT",
-  "keywords": ["keyboard", "productivity", "editor", "toggle"],
+  "keywords": ["keyboard", "productivity", "editor", "toggle", "teclado"],
   "author": {
     "name": "Repechul",
     "github": "repechul"
